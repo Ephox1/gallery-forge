@@ -1,0 +1,10 @@
+{
+  "id": "gallery-forge",
+  "name": "Gallery Forge",
+  "version": "1.0.2",
+  "minAppVersion": "1.5.0",
+  "description": "Drag-and-drop images to build Bases-powered galleries. Thumbnails in your vault, originals stay put.",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
