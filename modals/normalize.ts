@@ -118,7 +118,7 @@ function formatReport(entries: NormalizeLogEntry[], changed: number, backupFolde
 	if (backupFolder) lines.push(`Backup: ${backupFolder}`);
 	lines.push("");
 	for (const e of entries) {
-		lines.push(`[${e.level.toUpperCase()}] ${e.file} — ${e.message}`);
+		lines.push(`[${e.level.toUpperCase()}] ${e.file}: ${e.message}`);
 	}
 	return lines.join("\n");
 }

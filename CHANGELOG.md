@@ -13,12 +13,12 @@
 - Auto-derive gallery folder from display name when none is picked
 - Auto-open the drop-zone sidebar on plugin load when presets exist
 
-## 1.0.0 — initial release
+## 1.0.0 initial release
 
 - Drag-and-drop image entry creation with auto thumbnail generation
 - Multi-preset support (configure any folder in your vault as a gallery)
 - Setup wizard for first-run and adding new galleries
-- Base Builder — generates `.base` files from config with live YAML preview
+- Base Builder, generates `.base` files from config with live YAML preview
 - Bulk import from vault folder or external folder (desktop)
 - Templater-aware template processing with safe fallback
 - Normalize command with dry-run, backups, and configurable fallback priority

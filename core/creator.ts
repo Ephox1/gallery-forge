@@ -46,7 +46,7 @@ async function readTemplateContent(
 			return app.vault.read(f);
 		}
 		new Notice(
-			`Template file missing: ${preset.templateFilePath} — creating note with frontmatter only.`,
+			`Template file missing: ${preset.templateFilePath}. Creating note with frontmatter only.`,
 		);
 		return "";
 	}

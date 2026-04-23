@@ -18,7 +18,7 @@ export class WelcomeModal extends Modal {
 		contentEl.createEl("p", {
 			text:
 				"Gallery Forge turns any folder in your vault into a drag-and-drop image gallery. " +
-				"Pick a folder to get started — we'll set up everything inside it.",
+				"Pick a folder to get started and we'll set up everything inside it.",
 		});
 
 		const actions = contentEl.createEl("div", { cls: "gallery-forge-actions" });

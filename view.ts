@@ -158,7 +158,7 @@ export class GalleryForgeView extends ItemView {
 				createdFiles.push(outcome.noteFile);
 			} catch (err) {
 				failed++;
-				new Notice(`Failed: ${entry.displayName} — ${err instanceof Error ? err.message : String(err)}`);
+				new Notice(`Failed: ${entry.displayName}: ${err instanceof Error ? err.message : String(err)}`);
 			}
 		}
 

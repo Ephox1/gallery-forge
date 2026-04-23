@@ -71,7 +71,7 @@ export class MetadataModal extends Modal {
 		const { contentEl } = this;
 		contentEl.empty();
 		const e = this.entries[0];
-		contentEl.createEl("h2", { text: "Gallery Forge — new entry" });
+		contentEl.createEl("h2", { text: "Gallery Forge: new entry" });
 
 		new Setting(contentEl).setName("Name").addText((t) =>
 			t.setValue(e.displayName).onChange((v) => {
@@ -133,7 +133,7 @@ export class MetadataModal extends Modal {
 	private renderBatch(): void {
 		const { contentEl } = this;
 		contentEl.empty();
-		contentEl.createEl("h2", { text: `Gallery Forge — ${this.entries.length} entries` });
+		contentEl.createEl("h2", { text: `Gallery Forge: ${this.entries.length} entries` });
 
 		const applyAll = contentEl.createEl("div", { cls: "gallery-forge-apply-all" });
 		applyAll.createEl("strong", { text: "Apply to all: " });
@@ -231,7 +231,7 @@ export class MetadataModal extends Modal {
 		const submit = actions.createEl("button", { text: this.entries.length > 1 ? "Create all" : "Create" });
 		submit.onclick = (): void => {
 			if (this.entries.every((e) => e.skip)) {
-				new Notice("All entries skipped — nothing to create.");
+				new Notice("All entries skipped. Nothing to create.");
 				return;
 			}
 			this.resolved = true;

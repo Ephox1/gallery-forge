@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Troubleshooting guide
+    url: https://github.com/Ephox1/gallery-forge/blob/main/TROUBLESHOOTING.md
+    about: Check here first for common issues and fixes.
+  - name: Support guide
+    url: https://github.com/Ephox1/gallery-forge/blob/main/SUPPORT.md
+    about: How to ask for help and what to include in reports.

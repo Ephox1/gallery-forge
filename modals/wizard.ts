@@ -217,7 +217,7 @@ export class SetupWizardModal extends Modal {
 	private renderStep4(): void {
 		const { contentEl } = this;
 		contentEl.createEl("p", {
-			text: "Gallery base file — pick existing or generate new via Base Builder.",
+			text: "Gallery base file. Pick an existing one or generate a new one via the Base Builder.",
 		});
 
 		new Setting(contentEl)
@@ -369,7 +369,7 @@ export class SetupWizardModal extends Modal {
 				const derived = sanitizeFilename(this.state.displayName || "Gallery").replace(/\s+/g, "-");
 				this.state.galleryFolder = derived;
 				this.applyFolderDefaults();
-				new Notice(`No folder picked — using "${derived}".`);
+				new Notice(`No folder picked, using "${derived}".`);
 			}
 		}
 		if (this.step === 2) {
